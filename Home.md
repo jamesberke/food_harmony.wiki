@@ -36,11 +36,15 @@ Harsha Venkatesh, Nicholas Cheung, Steve Cao, James Berke
 
 ### Sunday, March 15th, 2020
 
-* MongoDb research into geospatial queries and building skeleton for user auth - Hersha
+* MongoDb research into geospatial queries and building skeleton for user auth - Harsha
 * API keys and research on accessing incoming data - Nick
 * Research on and base functionality of infinite scroll - Steve
 * Google Maps API research and mapping frontend component structures - James
 
 ### Monday, March 16th, 2020
 
+* Completing user auth and formatting User collection and model - Harsha
+* Completing restaurant collection and model - Nick
+* Completing frontend User auth - James
+* Working on and research for food index component on frontend - Steve
  
